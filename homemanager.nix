@@ -37,6 +37,7 @@
   imports = [
      ./home-modules/git.nix
      ./home-modules/alacritty.nix
+     ./home-modules/firefox.nix
    ];
 
   #-------STATE-VERSION--------

@@ -116,7 +116,7 @@
    
 
   #--------INSTALLATIONS----------
-  programs.firefox.enable = true;
+  #programs.firefox.enable = true; #firefox in hm!!!
 
   fonts.packages = with pkgs; [ nerd-fonts.meslo-lg ];
 
