@@ -96,6 +96,23 @@
     # jack.enable = true; # If you want to use JACK applications, uncomment this
   };
 
+  #----------BLUETOOTH-------------
+  hardware.enableRedistributableFirmware = true;
+  hardware.bluetooth = {
+    enable = true;
+    powerOnBoot = true; # Включать адаптер при загрузке системы
+    settings = {
+      General = {
+        # Включает отображение заряда батареи наушников/мышей и ускоряет переподключение
+        Experimental = true;
+        FastConnectable = true;
+      };
+      Policy = {
+        AutoEnable = true;
+      };
+    };
+  };
+
   #----------TOUCHPAD--------------
   services.libinput.enable = true;
 
@@ -166,7 +183,7 @@
   # Or disable the firewall altogether.
   # networking.firewall.enable = false;
 
-  #------IF-YOU-DELETE-THIS-FILE------ 
+  #---------------BACKUP------------- 
   # system.copySystemConfiguration = true;
 
   #-----------STATE-VERSION---------
