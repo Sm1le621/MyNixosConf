@@ -21,7 +21,6 @@
   ++
   #=====UNSTABLE=====
   (with unstable; [
-    claude-code
     wordcraft
     gridcraft
     viber
